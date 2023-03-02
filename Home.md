@@ -1,1 +1,2 @@
-Welcome to the MWF-SHINING wiki!
+* **基础型枪械说明（无自定义动画）**([连接](https://github.com/SIZStan/MWF-SHINING/wiki/%E5%9F%BA%E7%A1%80%E5%9E%8B%E6%9E%AA%E6%A2%B0%E8%AF%B4%E6%98%8E%EF%BC%88%E6%97%A0%E8%87%AA%E5%AE%9A%E4%B9%89%E5%8A%A8%E7%94%BB%EF%BC%89))
+* **增强型枪械说明（blender或者blockbench动画）**（连接）
