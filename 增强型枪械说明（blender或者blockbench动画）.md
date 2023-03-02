@@ -51,6 +51,14 @@
 > 是否允许玩家在冲刺的时候瞄准
 
 ## 增强版音效说明
+* weaponDraw
+
+> 可以自定义对应动画阶段的音效，对应draw
+
+* weaponDryFire
+
+> 可以自定义对应动画阶段的音效，对应preFire
+
 * weaponPreReload
 
 > 可以自定义对应动画阶段的音效，对应preReload
@@ -67,13 +75,29 @@
 
 > 可以自定义对应动画阶段的音效，对应postReloadEmpty
 
+* weaponPreLoad
+
+> 可以自定义对应动画阶段的音效，对应preLoad
+
 * weaponLoad
 
 > 可以自定义对应动画阶段的音效，对应load
 
+* weaponPostLoad
+
+> 可以自定义对应动画阶段的音效，对应postLoad
+
+* weaponPreUnoad
+
+> 可以自定义对应动画阶段的音效，对应preUnload
+
 * weaponUnoad
 
 > 可以自定义对应动画阶段的音效，对应unload
+
+* weaponPostUnoad
+
+> 可以自定义对应动画阶段的音效，对应postUnload
 ## 渲染配置[render]
 * animations
 
