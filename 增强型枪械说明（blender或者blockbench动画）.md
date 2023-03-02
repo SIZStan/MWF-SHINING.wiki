@@ -50,6 +50,46 @@
 
 > 是否允许玩家在冲刺的时候瞄准
 
+* accuracySneakFactor
+
+> 可用参数：数据类型Float
+
+> 示例："accuracySneakFactor": 0.7
+
+> 玩家在潜行[蹲下]时对子弹散射的影响[乘法]
+
+* accuracyCrawlFactor
+
+> 可用参数：数据类型Float
+
+> 示例："accuracyCrawlFactor": 0.5
+
+> 玩家在坐下时对子弹散射的影响[乘法]
+
+* accuracyAimFactor
+
+> 可用参数：数据类型Float
+
+> 示例："accuracyAimFactor": 0.1
+
+> 玩家在瞄准时对子弹散射的影响[乘法]
+
+* recoilCrawlYawFactor
+
+> 可用参数：数据类型Float
+
+> 示例："recoilCrawlYawFactor": 0.9
+
+> 玩家在趴下时对左右后坐力的影响[乘法]
+
+* recoilCrawlPitchFactor
+
+> 可用参数：数据类型Float
+
+> 示例："recoilCrawlPitchFactor": 0.6
+
+> 玩家在趴下时对上下后坐力的影响[乘法]
+
 ## 增强版音效说明
 * weaponDraw
 
