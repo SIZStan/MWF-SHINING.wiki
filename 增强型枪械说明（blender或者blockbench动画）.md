@@ -145,7 +145,7 @@
 
 > 示例：请查阅文件
 
-> 目前版本可用的枪械动画，详细的动画说明请查阅文件，连接([这里](https://www.dropbox.com/scl/fi/y8w8opol7x6muraac54g3/MWF-list.doc?dl=0&rlkey=z0m7zcxqtn0yjzmkci7frxtip))
+> 目前版本可用的枪械动画，详细的动画说明请查阅文件，连接([这里](https://www.dropbox.com/scl/fi/y8w8opol7x6muraac54g3/MWF-list.doc?dl=0&rlkey=z0m7zcxqtn0yjzmkci7frxtip))[打不开网页就移步群聊]
 
 * attachmentGroup
 
