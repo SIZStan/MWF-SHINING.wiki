@@ -247,3 +247,24 @@
 
 >>`globalRotate`--用于控制枪械的旋转，参数
 >>`x`, `y`, `z`----数据类型float
+
+* extra
+
+> 示例：请查阅文件
+
+> 新增的整体调节项，以下是子项设置：
+
+>>`modelRecoilBackwards`--用于控制枪械开火的前后抖动，参数
+>>``----数据类型float
+
+>>`modelRecoilUpwards`--用于控制枪械开火的上下抖动，参数
+>>``----数据类型float
+
+>>`modelRecoilShake`--用于控制枪械开火的左右抖动，参数
+>>``----数据类型float
+
+>>`modelGuiScale`--用于控制枪械在改装界面的缩放，参数
+>>``----数据类型float
+
+>>`modelGuiRotateCenter`--用于控制枪械在改装界面的旋转中心，参数
+>>`x`, `y`----数据类型float
